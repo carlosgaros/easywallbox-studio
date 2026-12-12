@@ -25,3 +25,7 @@ Przy obserwacji przydadzą się: żądany limit, limit potwierdzony, zmiana mocy
 `ble_core.py` zawiera niezależną od interfejsu obsługę protokołu, którą można wykorzystać w sterowniku Venus OS. Część parowania w tym prototypie jest przygotowana dla Windows; BlueZ i D-Bus Victrona wymagają osobnej implementacji.
 
 Mapowanie protokołu: https://github.com/mihaistana/easywallbox oraz https://github.com/paolofaz/Easywallbox---Esphome .
+
+## Kup mi piwo 🍺
+
+Jeśli projekt Ci się przydaje, możesz [postawić mi piwo przez PayPal](https://paypal.me/carlosgaros). Dzięki za wsparcie dalszego rozwoju!

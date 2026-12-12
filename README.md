@@ -69,6 +69,10 @@ Tests cover fragmented BLE frames, telemetry parsing, current bounds and readbac
 
 The companion [dbus-easywallbox](https://github.com/carlosgaros/dbus-easywallbox) driver exposes the charger in the original Victron Venus OS EV menu and adds L3-only solar-surplus regulation. Use one BLE controller at a time.
 
+## Support the project
+
+If this project helps you, you can [🍺 buy me a beer](https://paypal.me/carlosgaros) via PayPal. Thank you for supporting further development!
+
 ## Acknowledgements
 
 Protocol research: [mihaistana/easywallbox](https://github.com/mihaistana/easywallbox) and [paolofaz/Easywallbox---Esphome](https://github.com/paolofaz/Easywallbox---Esphome). See [NOTICE](NOTICE).
